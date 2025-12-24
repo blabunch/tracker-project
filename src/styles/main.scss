@@ -1,0 +1,29 @@
+@import './variables';
+@import './page';
+
+// 3. Стилі для тем (фони ігор)
+body.theme-cs2 {
+  background-image: url('../assets/social/cs2-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+body.theme-dota {
+  background-image: url('../assets/social/dota2-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  --color-primary: #2fd3c2;
+  --color-primary-hover: #73c1e5;
+}
+body.theme-valorant {
+  background-image: url('../assets/social/valo-bg.jpg');
+   background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  --color-primary: #FD4556;
+  --color-primary-hover: #FF8A91;
+}

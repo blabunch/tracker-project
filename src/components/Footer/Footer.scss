@@ -1,0 +1,31 @@
+.footer {
+  width: 100%;
+  padding: 30px 0;
+  margin-top: auto;
+  background: rgba(5, 5, 10, 0.9);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center;
+  backdrop-filter: blur(5px);
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__text {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1rem;
+    color: var(--text-dim);
+    letter-spacing: 1px;
+    margin: 0;
+  }
+  
+  small {
+      font-family: sans-serif;
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.2);
+  }
+}

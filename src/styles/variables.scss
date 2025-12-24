@@ -1,0 +1,13 @@
+
+:root {
+  // Кольори
+  --color-primary: #ff7300; // Помаранчевий (дефолтний)
+  --color-primary-hover: #ff9300;
+  --color-text: #ffffff;
+  --color-text-dim: #aaaaaa;
+  --color-bg-dark: #1a1a1a;
+  --color-bg-light: #2e2e2e;
+}
+
+// Шрифти можна залишити в $ для зручності
+$font-main: "Montserrat", sans-serif;
